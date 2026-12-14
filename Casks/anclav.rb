@@ -1,8 +1,8 @@
 cask "anclav" do
   arch arm: "arm64"
 
-  version "0.1.1"
-  sha256 "8ad97c415c5b51ccff718c04f07a0a4ca1ba0a62707e85c6e3369c9350721483"
+  version "0.1.2"
+  sha256 "a25f7e99f5f85994d22923a902fea3c7bbef86da1b73da580dbdbe2fdc0a305b"
 
   url "https://github.com/anclav-dev/anclav/releases/download/v#{version}/anclav-#{version}-macos-#{arch}.dmg"
   name "anclav"
@@ -28,7 +28,7 @@ cask "anclav" do
 
   caveats <<~EOS
     anclav is currently distributed without an Apple Developer ID signature or notarization.
-    Install from the tap:
+    Install from the tap (Homebrew 7+ requires trusting third-party taps once):
       brew tap anclav-dev/tap && brew trust anclav-dev/tap && brew install --cask anclav
 
     After verifying the SHA-256 checksum against SHA256SUMS.txt on the GitHub Release page,
