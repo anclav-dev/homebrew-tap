@@ -8,7 +8,9 @@ Official Homebrew tap for [anclav](https://github.com/anclav-dev/anclav) on macO
 brew tap anclav-dev/tap
 
 # Desktop app + CLI (recommended)
-brew install --cask --no-quarantine anclav
+brew trust anclav-dev/tap
+brew install --cask anclav
+xattr -dr com.apple.quarantine /Applications/anclav.app
 
 # CLI + VMM only
 brew install anclav-dev/tap/anclav
