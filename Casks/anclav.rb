@@ -1,8 +1,8 @@
 cask "anclav" do
   arch arm: "arm64"
 
-  version "0.3.3"
-  sha256 "b520e40c97f96d0f8e68d3e748fe70c0fa79097e2ca88a273499e3704bd53bdb"
+  version "0.3.4"
+  sha256 "f2df7a1fcedbf651fe3ff2c966d3796d7dfb63843677faf21ea2685a13750bc3"
 
   url "https://github.com/anclav-dev/anclav/releases/download/v#{version}/anclav-#{version}-macos-#{arch}.dmg"
   name "anclav"
@@ -27,12 +27,11 @@ cask "anclav" do
   ]
 
   caveats <<~EOS
-    anclav is currently distributed without an Apple Developer ID signature or notarization.
-    Install from the tap (Homebrew 7+ requires trusting third-party taps once):
-      brew tap anclav-dev/tap && brew trust anclav-dev/tap && brew install --cask anclav
+    anclav is an unsigned open-source build (no Apple Developer ID notarization).
+    To install without macOS Gatekeeper quarantine (Homebrew 7+ requires `brew trust anclav-dev/tap` once):
+      brew install --cask --no-quarantine anclav-dev/tap/anclav
 
-    After verifying the SHA-256 checksum against SHA256SUMS.txt on the GitHub Release page,
-    remove the quarantine attribute before opening the app:
+    If you installed without --no-quarantine, clear the quarantine attribute after verifying SHA256SUMS.txt on GitHub Releases:
       xattr -dr com.apple.quarantine /Applications/anclav.app
   EOS
 end
