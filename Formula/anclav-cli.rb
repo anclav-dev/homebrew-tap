@@ -7,7 +7,7 @@ class Anclav < Formula
   on_macos do
     on_arm do
       url "https://github.com/anclav-dev/anclav/releases/download/v#{version}/anclav-cli-#{version}-macos-arm64.tar.gz"
-      sha256 "f45ce7e67eaa35717fcfb35c8324b43a377c27e2d11ddd6ba80c9f6a17e7d03e"
+      sha256 "ff9f55dbd0fa445b1e40b1455a0850e7631b82a3963c3fa909419fcbef0a52dc"
     end
   end
 
