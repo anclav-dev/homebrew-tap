@@ -1,13 +1,13 @@
 class Anclav < Formula
   desc "Isolated local Linux workstations with per-profile network exits (CLI + VMM)"
   homepage "https://github.com/anclav-dev/anclav"
-  version "0.2.0"
+  version "0.2.1"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
       url "https://github.com/anclav-dev/anclav/releases/download/v#{version}/anclav-cli-#{version}-macos-arm64.tar.gz"
-      sha256 "199c1df2a56778fe1d352417dc9cede47ebcd9ebcbfc9a848ed1c74796824d09"
+      sha256 "18699361cf9eec63c6a511fe99436a22a82c03cf71d9af47a1c7207669c2845a"
     end
   end
 
