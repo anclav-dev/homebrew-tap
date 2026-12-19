@@ -1,8 +1,8 @@
 cask "anclav" do
   arch arm: "arm64"
 
-  version "0.3.8"
-  sha256 "41a70f8b545cf1d5ef847b67e049854f3518c6a3865c4813e77d7b245b723d4a"
+  version "0.3.9"
+  sha256 "2ee296d62c204ecbdb8fd28f20fd9186bb065bebc01164c86b1883468e3506a6"
 
   url "https://github.com/anclav-dev/anclav/releases/download/v#{version}/anclav-#{version}-macos-#{arch}.dmg"
   name "anclav"
